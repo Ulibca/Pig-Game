@@ -48,7 +48,7 @@
 ## 🛠 Как запустить проект
 1. Скачайте или клонируйте репозиторий:
   
-   git clone (https://github.com/Ulibca/Pig-Game/tree/main)
+   git clone (https://github.com/Ulibca/Pig-Game)
    
 2. ОGodot Engine 4.xne 4.x**.
 3. Импорт (Import)mport)** и выберите файл project.godot из папки проекта.
